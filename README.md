@@ -189,5 +189,6 @@ While `EDSRpro` produces a perceptually sharper image to the human eye, its extr
 ## Running the Code
 ```bash
 # Evaluate the best model
-python evaluate.py
+# optional - Create a virtual environment to reduce dependency issues
+python run.py
 ```
